@@ -6,6 +6,8 @@ kotlinpoet = "2.0.0"
 junit5 = "5.9.3"
 jvmTarget = "11"
 detekt = "1.23.6"
+com-vanniktech-maven-publish = "0.31.0"
+
 [libraries]
 kotlin-gradle = { module = "org.jetbrains.kotlin:kotlin-gradle-plugin", version.ref = "kotlin" }
 detekt-gradle = { module = "io.gitlab.arturbosch.detekt:detekt-gradle-plugin", version.ref = "detekt" }
@@ -39,3 +41,4 @@ ksp = { id = "com.google.devtools.ksp", version.ref = "ksp" }
 nexus-publish = { id = "io.github.gradle-nexus.publish-plugin", version = "2.0.0" }
 jmh = { id = "me.champeau.jmh", version = "0.6.6" }
 changelog = { id = "org.jetbrains.changelog", version = "2.2.1" }
+com-vanniktech-maven-publish = { id = "com.vanniktech.maven.publish", version.ref = "com-vanniktech-maven-publish" }

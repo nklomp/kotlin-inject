@@ -10,6 +10,12 @@ dependencyResolutionManagement {
     repositories {
         mavenCentral()
         google()
+        maven {
+            url = uri("https://nexus.sphereon.com/repository/sphereon-opensource-snapshots")
+        }
+        maven {
+            url = uri("https://nexus.sphereon.com/repository/sphereon-opensource-releases")
+        }
     }
 }
 
